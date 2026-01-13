@@ -1,5 +1,5 @@
 Akeem **Sulaimon**    
-**CELL** (248) 973-7247•**LinkedIn** [Akeem Sulaimon](https://www.linkedin.com/in/akeemsulaimon)
+**LinkedIn** [Akeem Sulaimon](https://www.linkedin.com/in/akeemsulaimon)
 
 ![image1.png][image1]  
 PROFILE	A Certified Data Analyst with a robust engineering background, equipped with extensive practical skills gained hands-on experience in various roles. Committed to continuous learning and professional development. Seeking to leverage data analysis expertise and engineering knowledge to drive informed decision-making and optimize business strategies in a professional setting.
